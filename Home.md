@@ -1,18 +1,21 @@
-# ZMK Eyelash Sofle Keyboard
+# Welcome to the AllieCatKeeb Wiki!
 
-[![Build Firmware](https://github.com/alliecatowo/zmk-sofle/actions/workflows/build.yml/badge.svg)](https://github.com/alliecatowo/zmk-sofle/actions/workflows/build.yml)
+This documentation serves as the comprehensive guide for the AllieCatKeeb, a custom Sofle keyboard running ZMK firmware.
 
-This is Allison Coleman's personal fork and English translation of the ZMK firmware configuration for the **"Eyelash Sofle"** split keyboard sold on AliExpress. This board is a popular low-profile 58-key split keyboard with OLED/e-ink displays and RGB support.
+Whether you're looking to build your own, flash the firmware, or customize the keymap, you'll find everything you need right here.
 
-## 📖 Documentation
+## Getting Started
 
-- [Quick Start Guide](docs/quick-start.md) - Get up and running quickly
-- [Hardware Overview](docs/hardware-overview.md) - Detailed hardware specifications
-- [Building Firmware](docs/building-firmware.md) - How to customize and build your own firmware
-- [Dongle Mode Setup](docs/dongle-mode.md) - Use a unified receiver for both halves
-- [ZMK Studio Guide](docs/zmk-studio.md) - Graphical keymap editor
-- [Troubleshooting](docs/troubleshooting.md) - Common issues and solutions
-- [Changelog](docs/changelog.md) - Version history and updates
+*   **[Quick Start Guide](quick-start.md)**: The fastest way to get your keyboard up and running.
+*   **[Hardware Overview](hardware-overview.md)**: Details about the components used in this build.
+*   **[Building Firmware](building-firmware.md)**: A guide to building the firmware from source.
+
+## Key Resources
+
+*   **[Official ZMK Docs](https://zmk.dev/docs)**: The definitive resource for the ZMK firmware.
+*   **[Sofle Keyboard Project](https://josefadamcik.github.io/SofleKeyboard/)**: The original design that inspired this keyboard.
+*   **[Dongle Display Module](https://github.com/englmaxi/zmk-dongle-display)**: The custom display used for the receiver dongle.
+*   **[Original AllieCatKeeb Design](https://www.aliexpress.us/item/3256807855305954.html)** from AliExpress seller
 
 ## 🚀 Quick Start
 
@@ -22,13 +25,13 @@ This is Allison Coleman's personal fork and English translation of the ZMK firmw
 2. Click the latest successful build
 3. Download the firmware artifacts
 4. Flash according to your setup:
-   - **Standard Mode**: `eyelash_sofle_studio_left.uf2` + `eyelash_sofle_standard_right.uf2`
+   - **Standard Mode**: `alliecat_keeb_studio_left.uf2` + `alliecat_keeb_standard_right.uf2`
    - **Dongle Mode**: `alliecatkeeb_dongle_central.uf2` + both peripheral firmwares
 
 ### Option 2: Fork and Build (Customizable)
 
 1. Fork this repository
-2. Edit `config/eyelash_sofle.keymap` to customize your layout
+2. Edit `config/alliecat_keeb.keymap` to customize your layout
 3. Push changes to trigger automatic builds
 4. Download firmware from Actions tab
 
@@ -64,7 +67,7 @@ This project is configured for the Eyelash Sofle, which typically uses:
 
 ## 🎨 Keymap
 
-The keymap diagram below is automatically updated with every change to the `config/eyelash_sofle.keymap` file.
+The keymap diagram below is automatically updated with every change to the `config/alliecat_keeb.keymap` file.
 
 <img src="keymap-drawer/sofle.svg" alt="Sofle Keymap Layout">
 
